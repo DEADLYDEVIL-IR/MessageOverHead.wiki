@@ -18,7 +18,8 @@ Welcome to the MessageOverHead Wiki!, here you can probably find answers to your
 
 &#x1F535; Support for GRADIENT colors (for version 1.16 and above)
 
-![image](https://user-images.githubusercontent.com/64157024/219088042-3027de65-65be-445e-816e-28516200a505.png)
+![image](https://user-images.githubusercontent.com/64157024/219106115-281c7497-e047-4fd5-a1f7-f385cbd66c0d.png)
+
 
 
 &#x1F535; Setting permissions for displaying and writing messages above your head
