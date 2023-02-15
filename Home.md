@@ -2,15 +2,19 @@ Welcome to the MessageOverHead Wiki!, here you can probably find answers to your
 
 ***
 ### Features
-&#x1F535; The appearance of player messages above his head
+&#x1F535; The appearance of player messages above his head (image here)
 
 &#x1F535; Multiline text support
+(image here)
 
 &#x1F535; Support for <font color="red">H E X colors (for version 1.16 and above)
+(image here)
 
 &#x1F535; Support for GADIENT colors (for version 1.16 and above)
+(image here)
 
 &#x1F535; Setting permissions for displaying and writing messages above your head
+(image here)
 
 &#x1F535; Full customization with customizable sound and message appearance effect
 
