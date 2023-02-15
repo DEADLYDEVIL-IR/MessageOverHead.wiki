@@ -36,6 +36,10 @@ Welcome to the MessageOverHead Wiki!, here you can probably find answers to your
 &#x1F535; Support chat's channel (implemented by other chat plugins)
 
 &#x1F535; PlaceholderAPI Support
+
+![image](https://user-images.githubusercontent.com/64157024/219102823-19e14981-e66f-4258-8683-348fad826e36.png)
+
+
 ***
 
 ### Dependency (Required)
