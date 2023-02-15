@@ -2,13 +2,19 @@ Welcome to the MessageOverHead Wiki!, here you can probably find answers to your
 
 ***
 ### Features
-&#x1F535; The appearance of player messages above his head (image here)
+&#x1F535; The appearance of player messages above his head 
+
+![image](https://user-images.githubusercontent.com/64157024/219085785-6e019dbe-a22a-4189-810a-05d945afc466.png)
 
 &#x1F535; Multiline text support
-(image here)
 
-&#x1F535; Support for <font color="red">H E X colors (for version 1.16 and above)
-(image here)
+![image](https://user-images.githubusercontent.com/64157024/219086113-199d3970-dd3b-489a-a823-7e00c062ea4e.png)
+
+
+&#x1F535; Support for H E X colors (for version 1.16 and above)
+
+![image](https://user-images.githubusercontent.com/64157024/219086842-b097fcd4-8f67-4941-92b3-ae5288b9056e.png)
+
 
 &#x1F535; Support for GADIENT colors (for version 1.16 and above)
 (image here)
