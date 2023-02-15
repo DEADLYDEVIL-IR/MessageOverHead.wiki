@@ -17,7 +17,9 @@ Welcome to the MessageOverHead Wiki!, here you can probably find answers to your
 
 
 &#x1F535; Support for GADIENT colors (for version 1.16 and above)
-(image here)
+
+![image](https://user-images.githubusercontent.com/64157024/219088042-3027de65-65be-445e-816e-28516200a505.png)
+
 
 &#x1F535; Setting permissions for displaying and writing messages above your head
 (image here)
