@@ -16,7 +16,7 @@ Welcome to the MessageOverHead Wiki!, here you can probably find answers to your
 ![image](https://user-images.githubusercontent.com/64157024/219086842-b097fcd4-8f67-4941-92b3-ae5288b9056e.png)
 
 
-&#x1F535; Support for GADIENT colors (for version 1.16 and above)
+&#x1F535; Support for GRADIENT colors (for version 1.16 and above)
 
 ![image](https://user-images.githubusercontent.com/64157024/219088042-3027de65-65be-445e-816e-28516200a505.png)
 
