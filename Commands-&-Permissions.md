@@ -1,7 +1,3 @@
-### Here you can see a full list of commands and permissions of the MessageOverHead plugin
-
-
-
 
 # Commands
 | Command | Permission | Description |
