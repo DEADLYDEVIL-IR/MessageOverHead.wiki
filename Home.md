@@ -1,1 +1,1 @@
-Welcome to the MessageOverHead Wiki!, here you can probably find answers 
+Welcome to the MessageOverHead Wiki!, here you can probably find answers to your questions.
