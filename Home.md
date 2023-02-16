@@ -22,6 +22,10 @@ Welcome to the MessageOverHead Wiki!, here you can probably find answers to your
 
 
 
+&#x1F535; PlaceholderAPI Support
+
+![image](https://user-images.githubusercontent.com/64157024/219102823-19e14981-e66f-4258-8683-348fad826e36.png)
+
 &#x1F535; Setting permissions for displaying and writing messages above your head
 
 
@@ -34,11 +38,6 @@ Welcome to the MessageOverHead Wiki!, here you can probably find answers to your
 &#x1F535; Support plugin for chat ([ChatControl](https://www.spigotmc.org/resources/chatcontrol%E2%84%A2-the-ultimate-chat-plugin-500-000-downloads-1-2-5-1-16-4.271/), [Chatty](https://www.spigotmc.org/resources/chatty-lightweight-universal-bukkit-chat-system-solution-1-7-10-1-19.59411/), etc.)
 
 &#x1F535; Support chat's channel (implemented by other chat plugins)
-
-&#x1F535; PlaceholderAPI Support
-
-![image](https://user-images.githubusercontent.com/64157024/219102823-19e14981-e66f-4258-8683-348fad826e36.png)
-
 
 ***
 
